@@ -1,0 +1,18 @@
+[
+    {
+        "timestamp": "2026-05-02 06:06:22.430677",
+        "city": "pasay",
+        "temperature": "Enable JavaScript and cookies to continue",
+        "condition": "Ray ID: 9f5217ceefcfddcc"
+    },
+    {
+        "timestamp": "2026-05-02 06:18:20.851792",
+        "city": "manila",
+        "temperature": 27.9
+    },
+    {
+        "timestamp": "2026-05-02 06:28:45.933616",
+        "city": "cebu",
+        "temperature": 25.9
+    }
+]
